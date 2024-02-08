@@ -1,5 +1,3 @@
-# Technical Spike Output Template
-
 ## Participants
 _External Participants: Who, if anyone, was included from outside of the team?_
   
