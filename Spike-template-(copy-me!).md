@@ -3,7 +3,7 @@ _External Participants: Who, if anyone, was included from outside of the team?_
   
 
 ## Project Documentation
-_Links to any sources considered and/or any outputs produced (links to POCs or Loom walkthroughs)_
+_Links to any sources considered and/or any outputs produced (links to POCs or Loom walkthroughs). Also include any blockers and decisions that impacted the outcome_
 
 
 ## Findings
