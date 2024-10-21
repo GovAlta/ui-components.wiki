@@ -1,4 +1,4 @@
-## Problem statement and desired outcome
+## Problem and outcome
 
 Right now when Angular developers are using our components, they don't get common developer features, such as:
   * Type Safety
