@@ -20,7 +20,7 @@ By doing this work, we will be speeding up all Angular developers that are using
 
 ### Design
 
-[] Design updated documentation website
+[ ] Design updated documentation website
 
 ### Automation and Integration
 
