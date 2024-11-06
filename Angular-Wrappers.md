@@ -20,27 +20,27 @@ By doing this work, we will be speeding up all Angular developers that are using
 
 ### Design
 
-[ ] Design updated documentation website
+* Design updated documentation website
 
 ### Automation and Integration
 
-[] Writing Cypress "component" tests
-[] Creating "upgrade path" documentation
+* Writing Cypress "component" tests
+* Creating "upgrade path" documentation
 
 ### Testing and Documentation
 
-[] Manual testing Angular and React wrappers
-[] Building updated documentation website
+* Manual testing Angular and React wrappers
+* Building updated documentation website
 
 ### Pre-Launch and Refinement
 
-[] Testing updated website
-[] Launching for Experimental Release
+* Testing updated website
+* Launching for Experimental Release
 
 ### Production Launch
 
-[] Major version release communication
-[] Releasing to the public
+* Major version release communication
+* Releasing to the public
 
 ## Milestones
 
