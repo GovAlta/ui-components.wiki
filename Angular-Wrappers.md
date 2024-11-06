@@ -18,9 +18,31 @@ By doing this work, we will be speeding up all Angular developers that are using
 
 ## High-level timeline
 
-![image](https://github.com/user-attachments/assets/f7ee555a-414c-4c73-b983-f81e5216c3f3)
+### Design
 
-### Milestones
+[] Design updated documentation website
+
+### Automation and Integration
+
+[] Writing Cypress "component" tests
+[] Creating "upgrade path" documentation
+
+### Testing and Documentation
+
+[] Manual testing Angular and React wrappers
+[] Building updated documentation website
+
+### Pre-Launch and Refinement
+
+[] Testing updated website
+[] Launching for Experimental Release
+
+### Production Launch
+
+[] Major version release communication
+[] Releasing to the public
+
+## Milestones
 
 1. Experimental Release - a release of the wrappers to a small subset of users to help us with testing
 2. Re-development of website - a major update to the website to allow users to see documentation for older versions, as well as the new and upgraded versions of our components
